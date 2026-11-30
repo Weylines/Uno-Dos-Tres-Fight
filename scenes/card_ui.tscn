@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://bkj02acxodd2p"]
+
+[ext_resource type="Script" uid="uid://c5vlwynhnbb36" path="res://scenes/card_ui.gd" id="1_5x102"]
+
+[node name="CardUI" type="Control" unique_id=1838942500]
+custom_minimum_size = Vector2(100, 150)
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_5x102")
+
+[node name="Panel" type="Panel" parent="." unique_id=163636379]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
